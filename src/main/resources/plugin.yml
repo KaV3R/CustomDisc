@@ -1,0 +1,16 @@
+name: CustomDiscs
+version: 1.0.0
+main: hu.ricsi.customdiscs.CustomDiscsPlugin
+api-version: "1.21"
+description: Minden vanilla zenecedehez sajat zenet rendel; a jukebox azt jatssza le.
+author: ricsi
+commands:
+  customdiscs:
+    description: CustomDiscs kezelese
+    usage: /customdiscs <list|reload|pack|send>
+    aliases: [cdiscs, cdisc]
+    permission: customdiscs.admin
+permissions:
+  customdiscs.admin:
+    description: A CustomDiscs parancsok hasznalata
+    default: op

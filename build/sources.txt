@@ -1,0 +1,9 @@
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\AudioConverter.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\CustomDiscsCommand.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\CustomDiscsPlugin.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\Json.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\LegacyText.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\OggInfo.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\PackBuilder.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\PackServer.java
+F:\mc_server\plugin-src\CustomDiscs\src\main\java\hu\ricsi\customdiscs\VanillaDiscs.java

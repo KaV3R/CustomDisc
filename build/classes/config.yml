@@ -1,0 +1,150 @@
+# =====================================================================
+#  CustomDiscs - sajat zene minden zenecedere
+# =====================================================================
+#
+#  HASZNALAT ROVIDEN
+#  1. Tedd a zenefajlokat ide:  plugins/CustomDiscs/songs/
+#     A fajl nevet a cederol nevezd el, es a plugin magatol felismeri:
+#         13.mp3            -> Music Disc 13
+#         pigstep.mp3       -> Music Disc Pigstep
+#         creator_music_box.ogg
+#     (mp3/wav/flac/m4a/opus is jo, a plugin ffmpeg-gel mono .ogg-ra konvertalja)
+#  2. Ird be lent a `discs` reszben, mi legyen a cede kiirt neve.
+#  3. /customdiscs reload  (vagy szerver ujraindítas)
+#  4. Aki bent van a szerveren, annak ujra be kell lepnie.
+#
+#  Amelyik cedehez nem adsz zenet, az tovabbra is a vanilla zenet jatssza.
+# ---------------------------------------------------------------------
+
+settings:
+  # A generalt hangok namespace-e a resource packban. Csak akkor valtoztasd,
+  # ha utkozik egy masik packkal.
+  namespace: customdiscs
+
+  # Nem .ogg fajlok automatikus konvertalasa (ffmpeg kell hozza).
+  auto-convert: true
+
+  # A Minecraft csak mono hangot tud terben (tavolsag szerint halkulva) lejatszani,
+  # ezert a sztereo fajlokat is monora konvertaljuk.
+  force-mono: true
+
+  # ffmpeg helye. "auto" = PATH, majd C:\ffmpeg\bin\ffmpeg.exe, majd /usr/bin/ffmpeg.
+  ffmpeg: auto
+
+  # Ogg Vorbis minoseg 0-10 (5 ~ 80 kbps mono; nagyobb szam = jobb hang + nagyobb resource pack)
+  quality: 5
+
+  # A zene hosszat a hangfajlbol olvassa ki. Ez azert fontos, mert a jukebox ennyi ido
+  # utan hagyja abba - ha rossz, tul hamar elhallgat vagy sokaig csendben marad.
+  detect-length: true
+
+  # Meddig hallatszik a jukebox (blokk). A vanilla 64.
+  hearing-range: 64
+
+  # "auto" = a szerver version.json-jabol olvassa ki (26.1.2 -> resource 84.0, data 101.1).
+  # Kezzel "major.minor" formaban is megadhato, pl. 84.0
+  resource-pack-format: auto
+  datapack-format: auto
+
+  # Ide generalja a datapackot. Ures = <fovilag>/datapacks/CustomDiscs
+  datapack-folder: ""
+
+resource-pack:
+  # host   = a plugin sajat mini webszerverrel kiszolgalja a csomagot (semmi teendo)
+  # manual = te tolted fel valahova, es lent az `url` linket kuldi ki
+  mode: host
+
+  # Csak mode: host eseten
+  bind: "0.0.0.0"
+  port: 8123
+  # A link, amit a kliens lat. "auto" = server-ip, vagy a gep LAN IP-je.
+  # Ha internetrol jatszanak, ird be ide a szerver publikus IP-jet vagy domainjet,
+  # es nyisd ki a fenti portot!
+  public-address: auto
+
+  # Csak mode: manual eseten (a plugin altal generalt zip-et kell feltolteni)
+  url: ""
+
+  send-on-join: true
+  # true = a csomag elutasitasa eseten a jatekos nem tud belepni
+  force: false
+  prompt: "&eA sajat zenek lejatszasahoz fogadd el ezt a csomagot."
+  description: "CustomDiscs - sajat zenecedek"
+  log-status: true
+
+# ---------------------------------------------------------------------
+#  CEDEK
+#
+#  song:       fajlnev a songs mappabol. Ha ures, a plugin automatikusan keresi
+#              a <cede neve>.* fajlt (pl. 13.mp3).
+#  name:       ami a cede tooltipjeben es a "Now playing" feliratban lesz.
+#              & szinkodok es &#RRGGBB hex szinek mukodnek. Ha ures, a fajlnev.
+#  length:     masodperc, vagy hagyd ki -> a fajlbol olvassa ki.
+#  comparator: 0-15 comparator kimenet, vagy hagyd ki -> vanilla ertek.
+# ---------------------------------------------------------------------
+discs:
+  # --- C418 cedek ---
+  music_disc_13:
+    song: ""
+    name: ""
+  music_disc_cat:
+    song: ""
+    name: ""
+  music_disc_blocks:
+    song: ""
+    name: ""
+  music_disc_chirp:
+    song: ""
+    name: ""
+  music_disc_far:
+    song: ""
+    name: ""
+  music_disc_mall:
+    song: ""
+    name: ""
+  music_disc_mellohi:
+    song: ""
+    name: ""
+  music_disc_stal:
+    song: ""
+    name: ""
+  music_disc_strad:
+    song: ""
+    name: ""
+  music_disc_ward:
+    song: ""
+    name: ""
+  music_disc_11:
+    song: ""
+    name: ""
+  music_disc_wait:
+    song: ""
+    name: ""
+  # --- ujabb cedek ---
+  music_disc_pigstep:
+    song: ""
+    name: ""
+  music_disc_otherside:
+    song: ""
+    name: ""
+  music_disc_5:
+    song: ""
+    name: ""
+  music_disc_relic:
+    song: ""
+    name: ""
+  music_disc_creator:
+    song: ""
+    name: ""
+  music_disc_creator_music_box:
+    song: ""
+    name: ""
+  music_disc_precipice:
+    song: ""
+    name: ""
+  music_disc_tears:
+    song: ""
+    name: ""
+  music_disc_lava_chicken:
+    song: ""
+    name: ""
